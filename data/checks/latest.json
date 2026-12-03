@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:16:55Z",
+ "generated": "2026-12-03T06:16:32Z",
  "latest": {
   "pravo-oryol|russia/oryol/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1717,
     "source_in_scope": 1717
    },
-   "check_id": "ru-pravo-oryol-20261202T054905Z",
+   "check_id": "ru-pravo-oryol-20261203T054627Z",
    "commits": null,
    "corpus": "russia/oryol/acts",
    "error": null,
-   "finished": "2026-12-02T05:49:45Z",
+   "finished": "2026-12-03T05:47:13Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region57: 1717 law-type documents listed (every page read); 1717 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1717 law-type documents in block region57; newest published 2026-11-06",
    "source": "pravo-oryol",
-   "started": "2026-12-02T05:49:05Z",
+   "started": "2026-12-03T05:46:27Z",
    "unexplained": 0,
    "update": {
     "parts": []
