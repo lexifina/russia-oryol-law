@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Oryol Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-03 05:47 UTC, Oryol Oblast: Official Internet Portal of Legal Information (region57): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-04 05:49 UTC, Oryol Oblast: Official Internet Portal of Legal Information (region57): 12 addresses read; 1 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Oryol Oblast: Official Internet Portal of Legal Information (region57)](http://publication.pravo.gov.ru/documents/block/region57) | `zakony-<year>/` | daily | 2026-12-03 05:47 UTC | no change | watched |
+| [Oryol Oblast: Official Internet Portal of Legal Information (region57)](http://publication.pravo.gov.ru/documents/block/region57) | `zakony-<year>/` | daily | 2026-12-04 05:49 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-04 05:48](checks/2026-12.md#ru-pravo-oryol-20261204t054806z) | pravo-oryol | 12 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-oryol-law/compare/d06a23867737...a80435e0d240) |
 | [2026-12-03 05:46](checks/2026-12.md#ru-pravo-oryol-20261203t054627z) | pravo-oryol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-02 05:49](checks/2026-12.md#ru-pravo-oryol-20261202t054905z) | pravo-oryol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 05:56](checks/2026-12.md#ru-pravo-oryol-20261201t055643z) | pravo-oryol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
