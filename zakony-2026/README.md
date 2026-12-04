@@ -1,6 +1,6 @@
 # Oryol Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 8 versions, from 2026-02-05 (latest in force: 2026-11-06) · <http://publication.pravo.gov.ru/documents/block/region57>
+Законы 2026 · 9 versions, from 2026-02-05 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region57>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -95,3 +95,4 @@
 | Закон № 3372-ОЗ | [3372-oz.md](3372-oz.md) | 1 | 2026-11-06 |
 | Закон № 3373-ОЗ | [3373-oz.md](3373-oz.md) | 1 | 2026-11-06 |
 | Закон № 3374-ОЗ | [3374-oz.md](3374-oz.md) | 1 | 2026-11-06 |
+| Закон № 3375-ОЗ | [3375-oz.md](3375-oz.md) | 1 | 2026-12-03 |
