@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:11:39Z",
+ "generated": "2026-12-10T01:07:27Z",
  "latest": {
   "pravo-oryol|russia/oryol/acts": {
    "attempt": 1,
@@ -13,55 +13,25 @@
    },
    "census": {
     "checked": 1743,
-    "current": 1718,
+    "current": 1743,
     "gone": 0,
-    "held": 1718,
-    "newest_in_repo": "2026-12-03",
-    "pending": 25,
-    "repo": 1718,
+    "held": 1743,
+    "newest_in_repo": "2026-12-09",
+    "pending": 0,
+    "repo": 1743,
     "source_in_scope": 1743
    },
-   "check_id": "ru-pravo-oryol-20261209T154413Z",
-   "commits": {
-    "count": 2,
-    "from": "fa21692350120dc85b23d643b0202c0ee7d6801f",
-    "to": "328e522c1e792b24d40a3e52185dc4c4a19c20f5"
-   },
+   "check_id": "ru-pravo-oryol-20261210T003555Z",
+   "commits": null,
    "corpus": "russia/oryol/acts",
    "error": null,
-   "finished": "2026-12-09T15:45:05Z",
+   "finished": "2026-12-10T00:36:36Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region57: 1743 law-type documents listed (every page read); 1718 held here; 25 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region57: 1743 law-type documents listed (every page read); 1743 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "5700202612090001",
-     "5700202612090002",
-     "5700202612090003",
-     "5700202612090004",
-     "5700202612090005",
-     "5700202612090006",
-     "5700202612090007",
-     "5700202612090009",
-     "5700202612090010",
-     "5700202612090012",
-     "5700202612090013",
-     "5700202612090014",
-     "5700202612090015",
-     "5700202612090016",
-     "5700202612090017",
-     "5700202612090018",
-     "5700202612090019",
-     "5700202612090020",
-     "5700202612090021",
-     "5700202612090022",
-     "5700202612090023",
-     "5700202612090026",
-     "5700202612090027",
-     "5700202612090028",
-     "5700202612090029"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -69,52 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "5700202612090001",
-     "5700202612090002",
-     "5700202612090003",
-     "5700202612090004",
-     "5700202612090005",
-     "5700202612090006",
-     "5700202612090007",
-     "5700202612090009",
-     "5700202612090010",
-     "5700202612090012",
-     "5700202612090013",
-     "5700202612090014",
-     "5700202612090015",
-     "5700202612090016",
-     "5700202612090017",
-     "5700202612090018",
-     "5700202612090019",
-     "5700202612090020",
-     "5700202612090021",
-     "5700202612090022",
-     "5700202612090023",
-     "5700202612090026",
-     "5700202612090027",
-     "5700202612090028",
-     "5700202612090029"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1743 law-type documents in block region57; newest published 2026-12-09",
    "source": "pravo-oryol",
-   "started": "2026-12-09T15:44:13Z",
+   "started": "2026-12-10T00:35:55Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261209-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
