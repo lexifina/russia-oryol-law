@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Oryol Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-21 15:05 UTC, Oryol Oblast: Official Internet Portal of Legal Information (region57): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-22 15:05 UTC, Oryol Oblast: Official Internet Portal of Legal Information (region57): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:05](checks/2026-12.md#ru-pravo-oryol-20261222t150549z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 14:05](checks/2026-12.md#ru-pravo-oryol-20261222t140552z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 13:05](checks/2026-12.md#ru-pravo-oryol-20261222t130535z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 12:05](checks/2026-12.md#ru-pravo-oryol-20261222t120535z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 11:05](checks/2026-12.md#ru-pravo-oryol-20261222t110536z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 10:05](checks/2026-12.md#ru-pravo-oryol-20261222t100535z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 09:05](checks/2026-12.md#ru-pravo-oryol-20261222t090535z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 08:05](checks/2026-12.md#ru-pravo-oryol-20261222t080537z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 05:11](checks/2026-12.md#ru-pravo-oryol-20261222t051144z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 15:05](checks/2026-12.md#ru-pravo-oryol-20261221t150535z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 14:05](checks/2026-12.md#ru-pravo-oryol-20261221t140539z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 13:05](checks/2026-12.md#ru-pravo-oryol-20261221t130534z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
