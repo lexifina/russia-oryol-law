@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Oryol Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Oryol Oblast: Official Internet Portal of Legal Information (region57): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Oryol Oblast: Official Internet Portal of Legal Information (region57): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-oryol-20261226t211032z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-oryol-20261223t080600z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:11](checks/2026-12.md#ru-pravo-oryol-20261223t051148z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-oryol-20261222t150549z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:05](checks/2026-12.md#ru-pravo-oryol-20261222t140552z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:05](checks/2026-12.md#ru-pravo-oryol-20261222t130535z) | pravo-oryol | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:47](checks/2026-11.md#ru-pravo-oryol-20261129t054701z) | pravo-oryol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:53](checks/2026-11.md#ru-pravo-oryol-20261128t055316z) | pravo-oryol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:44](checks/2026-11.md#ru-pravo-oryol-20261127t054427z) | pravo-oryol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:48](checks/2026-11.md#ru-pravo-oryol-20261126t054840z) | pravo-oryol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:23](checks/2026-11.md#ru-pravo-oryol-20261125t062313z) | pravo-oryol | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:24](checks/2026-11.md#ru-pravo-oryol-20261124t142408z) | pravo-oryol | 13 | 28 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-oryol-law/compare/2b010f9bc219...8127aeb959c3) |
 
 ## Check it yourself
 
